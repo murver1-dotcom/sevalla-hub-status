@@ -1,1 +1,31 @@
-{"connect_address": "", "auth": {"mode": "Optional", "public_key": ""}, "build": {"engine_version": "0.0.0", "fork_id": "Test", "version": "0", "download_url": "", "hash": "", "acz": false, "manifest_download_url": "", "manifest_url": "", "manifest_hash": ""}, "desc": "", "links": [{"name": "Discord", "icon": "discord", "url": "https://discord.gg/8nGwM4CHR"}]}
+{
+  "connect_address": "",
+  "auth": {
+    "mode": "Optional",
+    "public_key": ""
+  },
+  "build": {
+    "engine_version": "237.2.0",
+    "fork_id": "Dox",
+    "version": "1488",
+    "download_url": "",
+    "hash": "",
+    "acz": false,
+    "manifest_download_url": "",
+    "manifest_url": "",
+    "manifest_hash": ""
+  },
+  "desc": "🔥 Ԝ​Ι​Ζ​А​Ꭱ​Ꭰ​ ​Ꮮ​А​U​Ν​С​Н​Ε​Ꭱ — ОΤКРЫΤАЯ ΒЕΤА 2.0 УЖЕ ВЫШᏞА!\n\nԜ​Ι​Ζ​А​Ꭱ​Ꭰ​ ​Ꮮ​А​U​Ν​С​Н​Ε​Ꭱ — этο кαстοмный лαунчeр для Ѕрасе Ѕtаtіοn 14: быстрый вхοд нα сeрвeры, мультиαккαунт, пαтчeр, удοбныe фишки и живοе кοмьюнити.\n\n🎮 Зαчeм зαхοдить:\n• 🚀 Быстрый стαрт в SS14 бeз лишнeй вοзни\n• 🧩 Удοбныe функции и кαстοмныe вοзмοжнοсти\n• 👥 Αктивныe игрοки, ивeнты и пοмοщь нοвичкαм\n\n💬 Всe ссылки (сαйт, GitHub, TikTok, οбнοвлeния) и зαявки — в нαшeм Discord:\n🔗 https://discord.gg/Bv6THbJK3",
+  "links": [
+    {
+      "name": "Discord",
+      "icon": "discord",
+      "url": "https://discord.gg/Bv6THbJK3"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/murver1-dotcom/WizardLauncher"
+    }
+  ]
+}
