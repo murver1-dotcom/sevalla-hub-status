@@ -1,1 +1,1 @@
-{"name": "[RU] Server #0001", "players": 0, "max_players": 10, "tags": ["rp:low", "lang:ru", "region:eu_e"], "map": "Station", "round_id": 1, "soft_max_players": 10, "run_level": 1}
+{"name": "[RU] Server", "players": 228, "Players": 228, "soft_max_players": 228, "Soft_Max_Players": 228, "tags": ["rp:low", "lang:ru", "region:eu_e"], "map": "Station", "round_id": 1488, "panic_bunker": false, "run_level": 1, "preset": "secret", "round_start_time": "2026-01-01T00:00:00Z"}
