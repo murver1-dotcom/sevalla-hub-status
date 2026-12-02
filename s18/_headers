@@ -1,0 +1,8 @@
+/status.json
+  Content-Type: application/json
+/info.json
+  Content-Type: application/json
+/status
+  Content-Type: application/json
+/info
+  Content-Type: application/json
